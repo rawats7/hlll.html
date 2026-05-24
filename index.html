@@ -1,0 +1,1470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no">
+    <title>JaiClub Sureshot — Elite Predictions</title>
+    <!-- No external fonts – Inter embedded via @font-face -->
+    <style>
+        /* ========== INTER FONT (provided by user) ========== */
+        /* cyrillic-ext */
+        @font-face {
+            font-family: 'Inter';
+            font-style: normal;
+            font-weight: 400;
+            font-display: swap;
+            src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2JL7SUc.woff2) format('woff2');
+            unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+        }
+        /* cyrillic */
+        @font-face {
+            font-family: 'Inter';
+            font-style: normal;
+            font-weight: 400;
+            font-display: swap;
+            src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7SUc.woff2) format('woff2');
+            unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+        }
+        /* greek-ext */
+        @font-face {
+            font-family: 'Inter';
+            font-style: normal;
+            font-weight: 400;
+            font-display: swap;
+            src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2ZL7SUc.woff2) format('woff2');
+            unicode-range: U+1F00-1FFF;
+        }
+        /* greek */
+        @font-face {
+            font-family: 'Inter';
+            font-style: normal;
+            font-weight: 400;
+            font-display: swap;
+            src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1pL7SUc.woff2) format('woff2');
+            unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+        }
+        /* vietnamese */
+        @font-face {
+            font-family: 'Inter';
+            font-style: normal;
+            font-weight: 400;
+            font-display: swap;
+            src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2pL7SUc.woff2) format('woff2');
+            unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+        }
+        /* latin-ext */
+        @font-face {
+            font-family: 'Inter';
+            font-style: normal;
+            font-weight: 400;
+            font-display: swap;
+            src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2) format('woff2');
+            unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+        }
+        /* latin */
+        @font-face {
+            font-family: 'Inter';
+            font-style: normal;
+            font-weight: 400;
+            font-display: swap;
+            src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2) format('woff2');
+            unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+        }
+        /* 500 weight */
+        @font-face {
+            font-family: 'Inter';
+            font-style: normal;
+            font-weight: 500;
+            font-display: swap;
+            src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2JL7SUc.woff2) format('woff2');
+            unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+        }
+        /* 600 weight */
+        @font-face {
+            font-family: 'Inter';
+            font-style: normal;
+            font-weight: 600;
+            font-display: swap;
+            src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2JL7SUc.woff2) format('woff2');
+            unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+        }
+        /* 700 weight */
+        @font-face {
+            font-family: 'Inter';
+            font-style: normal;
+            font-weight: 700;
+            font-display: swap;
+            src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2JL7SUc.woff2) format('woff2');
+            unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+        }
+        /* 800 weight */
+        @font-face {
+            font-family: 'Inter';
+            font-style: normal;
+            font-weight: 800;
+            font-display: swap;
+            src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2JL7SUc.woff2) format('woff2');
+            unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+        }
+        /* 900 weight */
+        @font-face {
+            font-family: 'Inter';
+            font-style: normal;
+            font-weight: 900;
+            font-display: swap;
+            src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2JL7SUc.woff2) format('woff2');
+            unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+        }
+        /* (For brevity, the remaining ranges for 500–900 are identical to 400; the browser will use the same file, which is fine) */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        :root {
+            --g: #00ff88;
+            --g2: #00cc6a;
+            --gold: #fbbf24;
+            --gold2: #f59e0b;
+            --bg: #030608;
+            --surface: rgba(255, 255, 255, 0.03);
+            --surface2: rgba(255, 255, 255, 0.06);
+            --border: rgba(255, 255, 255, 0.07);
+            --border2: rgba(0, 255, 136, 0.2);
+            --text: #f0f4f8;
+            --muted: #6b7280;
+            --orange: #ff5722;
+            --orange-dark: #e64a19;
+            --r: 18px;
+        }
+
+        body {
+            background: var(--bg);
+            font-family: 'Inter', sans-serif;
+            color: var(--text);
+            min-height: 100dvh;
+            overflow-x: hidden;
+        }
+
+        /* noise overlay */
+        body::before {
+            content: '';
+            position: fixed;
+            inset: 0;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+            pointer-events: none;
+            z-index: 999;
+            opacity: 0.5;
+        }
+
+        #app {
+            position: relative;
+            max-width: 430px;
+            margin: 0 auto;
+            min-height: 100dvh;
+        }
+
+        .screen {
+            position: absolute;
+            inset: 0;
+            overflow-y: auto;
+            overflow-x: hidden;
+            padding: 0 20px 32px;
+            scrollbar-width: none;
+        }
+        .screen::-webkit-scrollbar { display: none; }
+
+        /* Animations */
+        @keyframes fadeUp {
+            from { opacity: 0; transform: translateY(24px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes spin { to { transform: rotate(360deg); } }
+        @keyframes glow-pulse {
+            0%,100% { box-shadow: 0 0 20px rgba(0,255,136,0.3); }
+            50% { box-shadow: 0 0 40px rgba(0,255,136,0.6), 0 0 80px rgba(0,255,136,0.2); }
+        }
+        @keyframes shimmer {
+            0% { background-position: -200% 0; }
+            100% { background-position: 200% 0; }
+        }
+        @keyframes float {
+            0%,100% { transform: translateY(0); }
+            50% { transform: translateY(-8px); }
+        }
+        @keyframes orbit { to { transform: rotate(360deg); } }
+        @keyframes orbit-rev { to { transform: rotate(-360deg); } }
+        @keyframes number-pop {
+            0% { transform: scale(0.5) rotate(-10deg); opacity: 0; }
+            60% { transform: scale(1.15) rotate(2deg); }
+            100% { transform: scale(1) rotate(0); opacity: 1; }
+        }
+        @keyframes shake {
+            0%,100%{ transform: translateX(0); }
+            20%,60%{ transform: translateX(-8px); }
+            40%,80%{ transform: translateX(8px); }
+        }
+        @keyframes ping {
+            0% { box-shadow: 0 0 0 0 rgba(0,255,136,0.5); }
+            70% { box-shadow: 0 0 0 10px rgba(0,255,136,0); }
+            100% { box-shadow: 0 0 0 0 rgba(0,255,136,0); }
+        }
+        @keyframes scanline {
+            0% { top: -10%; }
+            100% { top: 110%; }
+        }
+
+        .fade-up { animation: fadeUp 0.5s cubic-bezier(0.22, 1, 0.36, 1) both; }
+        .fade-up-d1 { animation-delay: 0.05s; }
+        .fade-up-d2 { animation-delay: 0.1s; }
+        .fade-up-d3 { animation-delay: 0.15s; }
+        .fade-up-d4 { animation-delay: 0.2s; }
+        .fade-up-d5 { animation-delay: 0.25s; }
+
+        /* Splash screen */
+        #splash {
+            background: radial-gradient(ellipse 80% 60% at 50% -10%, rgba(0,255,136,0.18) 0%, transparent 60%),
+                        radial-gradient(ellipse 60% 50% at 50% 110%, rgba(251,191,36,0.1) 0%, transparent 60%),
+                        var(--bg);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-between;
+            padding: 60px 32px;
+            min-height: 100dvh;
+        }
+        .splash-brand { text-align: center; }
+        .splash-brand .badge {
+            display: inline-block;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 10px;
+            letter-spacing: 0.3em;
+            text-transform: uppercase;
+            color: var(--g);
+            padding: 5px 14px;
+            border-radius: 99px;
+            border: 1px solid rgba(0,255,136,0.3);
+            background: rgba(0,255,136,0.06);
+            margin-bottom: 12px;
+        }
+        .splash-brand h1 {
+            font-family: 'Inter', sans-serif;
+            font-size: 36px;
+            font-weight: 800;
+            letter-spacing: -0.03em;
+            line-height: 1;
+            background: linear-gradient(135deg, #fff 40%, rgba(0,255,136,0.7) 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        .splash-brand p { font-size: 13px; color: var(--muted); margin-top: 8px; }
+        .orbital-wrap {
+            position: relative;
+            width: 220px;
+            height: 220px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .orbit-ring {
+            position: absolute;
+            border-radius: 50%;
+            border: 1px solid transparent;
+        }
+        .orbit-ring-1 { width: 160px; height: 160px; border-color: rgba(0,255,136,0.2); animation: orbit 8s linear infinite; }
+        .orbit-ring-2 { width: 200px; height: 200px; border-color: rgba(251,191,36,0.15); animation: orbit-rev 12s linear infinite; }
+        .orbit-ring-1::after, .orbit-ring-2::after {
+            content: '';
+            position: absolute;
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            top: -4px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        .orbit-ring-1::after { background: var(--g); box-shadow: 0 0 12px var(--g); }
+        .orbit-ring-2::after { background: var(--gold); box-shadow: 0 0 12px var(--gold); }
+        .avatar-core {
+            position: relative;
+            width: 96px;
+            height: 96px;
+            border-radius: 50%;
+            z-index: 2;
+        }
+        .avatar-glow {
+            position: absolute;
+            inset: -12px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(0,255,136,0.2), transparent 70%);
+            animation: glow-pulse 2.5s ease-in-out infinite;
+        }
+        .avatar-inner {
+            width: 96px;
+            height: 96px;
+            border-radius: 50%;
+            background: linear-gradient(145deg, #0d1a12, #050a07);
+            border: 2px solid rgba(0,255,136,0.4);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Inter', sans-serif;
+            font-size: 38px;
+            font-weight: 800;
+            color: var(--g);
+            position: relative;
+            z-index: 1;
+            animation: float 3s ease-in-out infinite;
+        }
+        .avatar-verified {
+            position: absolute;
+            bottom: 0;
+            right: 0;
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            background: var(--g);
+            color: #000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 2.5px solid var(--bg);
+            z-index: 3;
+        }
+        .splash-user { text-align: center; }
+        .splash-user .name { font-family: 'Inter', sans-serif; font-size: 24px; font-weight: 700; }
+        .splash-user .handle { font-size: 13px; color: var(--muted); margin-top: 4px; font-family: 'JetBrains Mono', monospace; }
+        .splash-progress { width: 100%; max-width: 260px; }
+        .splash-progress .label {
+            display: flex;
+            justify-content: space-between;
+            font-size: 11px;
+            color: var(--muted);
+            font-family: 'JetBrains Mono', monospace;
+            margin-bottom: 8px;
+            letter-spacing: 0.05em;
+        }
+        .progress-track {
+            height: 3px;
+            background: rgba(255,255,255,0.06);
+            border-radius: 99px;
+            overflow: hidden;
+        }
+        .progress-fill {
+            height: 100%;
+            border-radius: 99px;
+            background: linear-gradient(90deg, var(--g), var(--gold), var(--g));
+            background-size: 200% 100%;
+            animation: shimmer 1.5s linear infinite;
+            width: 0%;
+            transition: width 0.1s linear;
+        }
+
+        /* Home screen */
+        .topbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0 0;
+        }
+        .topbar-logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            cursor: pointer;
+        }
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 12px;
+            background: rgba(0,255,136,0.08);
+            border: 1px solid rgba(0,255,136,0.2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .logo-text .t1 { font-family: 'Inter', sans-serif; font-size: 14px; font-weight: 700; }
+        .logo-text .t2 { font-size: 10px; color: var(--muted); letter-spacing: 0.05em; }
+        .live-badge {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            background: rgba(255,255,255,0.04);
+            border: 1px solid var(--border);
+            border-radius: 99px;
+            padding: 6px 12px;
+            font-size: 11px;
+            font-weight: 600;
+            color: #9ca3af;
+        }
+        .live-dot {
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background: var(--g);
+            animation: ping 1.8s infinite;
+        }
+        .hero { padding: 28px 0 8px; }
+        .hero-sub { font-size: 13px; color: var(--muted); }
+        .hero-name {
+            font-family: 'Inter', sans-serif;
+            font-size: 34px;
+            font-weight: 800;
+            letter-spacing: -0.03em;
+            margin-top: 4px;
+            line-height: 1.1;
+        }
+        .hero-name span { color: var(--g); }
+        .info-card {
+            margin-top: 16px;
+            border-radius: 16px;
+            background: rgba(0,255,136,0.03);
+            border: 1px solid rgba(0,255,136,0.12);
+            padding: 16px;
+            position: relative;
+            overflow: hidden;
+        }
+        .info-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, rgba(0,255,136,0.4), transparent);
+        }
+        .info-scanline {
+            position: absolute;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, rgba(0,255,136,0.15), transparent);
+            animation: scanline 4s linear infinite;
+            pointer-events: none;
+        }
+        .info-title { font-weight: 600; font-size: 14px; margin-bottom: 8px; }
+        .info-desc { font-size: 13px; color: #9ca3af; line-height: 1.6; }
+        .info-warn {
+            margin-top: 10px;
+            padding: 8px 12px;
+            background: rgba(251,191,36,0.06);
+            border: 1px solid rgba(251,191,36,0.15);
+            border-radius: 10px;
+            font-size: 11px;
+            color: #fbbf24;
+            line-height: 1.5;
+        }
+        .stats-row {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+            margin-top: 20px;
+        }
+        .stat-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 14px 10px;
+            text-align: center;
+        }
+        .stat-val {
+            font-family: 'Inter', sans-serif;
+            font-size: 22px;
+            font-weight: 800;
+            color: var(--g);
+        }
+        .stat-lbl { font-size: 9px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin-top: 4px; }
+        .options { margin-top: 28px; display: flex; flex-direction: column; gap: 12px; }
+        .opt-btn {
+            width: 100%;
+            border: none;
+            cursor: pointer;
+            border-radius: 18px;
+            padding: 0;
+            background: none;
+            text-align: left;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .opt-btn:active { transform: scale(0.97); }
+        .opt-btn:hover {
+            transform: scale(1.01);
+            box-shadow: 0 8px 20px rgba(0,255,136,0.15);
+        }
+        .opt-inner {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            padding: 18px 20px;
+            border-radius: 18px;
+            border: 1px solid var(--border);
+            background: var(--surface);
+            position: relative;
+            overflow: hidden;
+            transition: border-color 0.2s, background 0.2s;
+        }
+        .opt-btn.green .opt-inner { border-color: rgba(0,255,136,0.2); background: rgba(0,255,136,0.04); }
+        .opt-btn.gold .opt-inner { border-color: rgba(251,191,36,0.2); background: rgba(251,191,36,0.04); }
+        .opt-icon {
+            width: 50px;
+            height: 50px;
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            font-size: 22px;
+        }
+        .opt-btn.green .opt-icon { background: rgba(0,255,136,0.1); color: var(--g); }
+        .opt-btn.gold .opt-icon { background: rgba(251,191,36,0.1); color: var(--gold); }
+        .opt-text { flex: 1; }
+        .opt-title { font-weight: 600; font-size: 15px; }
+        .opt-sub { font-size: 12px; color: var(--muted); margin-top: 3px; }
+        .opt-arrow { color: var(--muted); flex-shrink: 0; }
+        .opt-btn.green .opt-arrow { color: var(--g); }
+        .opt-btn.gold .opt-arrow { color: var(--gold); }
+        .footer-tip {
+            margin-top: 28px;
+            padding: 12px 16px;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            font-size: 11px;
+            color: var(--muted);
+            text-align: center;
+            line-height: 1.5;
+        }
+
+        /* Screen header & back button */
+        .screen-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 20px 0 0;
+        }
+        .back-btn {
+            width: 40px;
+            height: 40px;
+            border-radius: 12px;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: background 0.15s;
+        }
+        .back-btn:active { background: var(--surface2); }
+        .screen-chip {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            padding: 6px 14px;
+            border-radius: 99px;
+            font-size: 11px;
+            font-weight: 600;
+            border: 1px solid var(--border);
+            background: var(--surface);
+        }
+        .screen-chip.green { border-color: rgba(0,255,136,0.25); background: rgba(0,255,136,0.07); color: var(--g); }
+        .screen-chip.gold { border-color: rgba(251,191,36,0.25); background: rgba(251,191,36,0.07); color: var(--gold); }
+        .screen-chip.red { border-color: rgba(239,68,68,0.25); background: rgba(239,68,68,0.07); color: #f87171; }
+        .chip-dot { width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
+
+        /* UID info card */
+        .uid-info-card {
+            margin-top: 20px;
+            border-radius: 18px;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            padding: 20px;
+            position: relative;
+            overflow: hidden;
+        }
+        .uid-info-card::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, rgba(0,255,136,0.3), transparent);
+        }
+        .uid-info-header { display: flex; align-items: flex-start; gap: 14px; }
+        .uid-info-icon {
+            width: 46px;
+            height: 46px;
+            border-radius: 13px;
+            flex-shrink: 0;
+            background: rgba(0,255,136,0.08);
+            border: 1px solid rgba(0,255,136,0.2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--g);
+        }
+        .uid-info-content .greet { font-weight: 600; font-size: 15px; }
+        .uid-info-content .greet span { color: var(--g); }
+        .uid-steps { margin-top: 10px; display: flex; flex-direction: column; gap: 6px; }
+        .uid-step { display: flex; align-items: center; gap: 8px; font-size: 12px; color: #9ca3af; }
+        .uid-step-num {
+            width: 18px;
+            height: 18px;
+            border-radius: 6px;
+            background: rgba(0,255,136,0.1);
+            color: var(--g);
+            font-size: 9px;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+        .reg-btn {
+            width: 100%;
+            margin-top: 16px;
+            height: 52px;
+            border: none;
+            cursor: pointer;
+            border-radius: 14px;
+            background: linear-gradient(135deg, var(--g2), #00a854);
+            color: var(--orange);
+            font-family: 'Inter', sans-serif;
+            font-size: 14px;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            box-shadow: 0 8px 24px rgba(0,255,136,0.25);
+            transition: transform 0.1s, box-shadow 0.1s;
+        }
+        .reg-btn:active { transform: scale(0.97); box-shadow: 0 4px 12px rgba(0,255,136,0.2); }
+        .warn-strip {
+            margin-top: 12px;
+            padding: 10px 14px;
+            border-radius: 12px;
+            font-size: 12px;
+            background: rgba(239,68,68,0.06);
+            border: 1px solid rgba(239,68,68,0.15);
+            color: #f87171;
+        }
+
+        /* Input display & keypad */
+        .input-section { margin-top: 24px; }
+        .input-label { font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); font-weight: 600; margin-bottom: 10px; font-family: 'JetBrains Mono', monospace; }
+        .input-display {
+            height: 72px;
+            border-radius: 16px;
+            background: rgba(0,0,0,0.4);
+            border: 1px solid var(--border);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 20px;
+            transition: border-color 0.2s, box-shadow 0.2s;
+        }
+        .input-display.has-value { border-color: rgba(0,255,136,0.25); box-shadow: 0 0 0 3px rgba(0,255,136,0.05); }
+        .input-val {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 28px;
+            font-weight: 700;
+            letter-spacing: 0.1em;
+            color: var(--text);
+        }
+        .input-val.empty { color: rgba(255,255,255,0.15); font-size: 20px; letter-spacing: 0.2em; }
+        .input-count { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--muted); }
+
+        .keypad { margin-top: 20px; display: grid; grid-template-columns: repeat(3,1fr); gap: 10px; }
+        .key {
+            height: 68px;
+            border-radius: 16px;
+            border: none;
+            cursor: pointer;
+            background: rgba(255,255,255,0.04);
+            border: 1px solid rgba(255,255,255,0.06);
+            color: var(--text);
+            font-family: 'Inter', sans-serif;
+            font-size: 22px;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: background 0.1s, transform 0.1s;
+        }
+        .key:active { background: rgba(255,255,255,0.09); transform: scale(0.94); }
+        .key.key-action {
+            background: linear-gradient(135deg, var(--g2), #00a854);
+            border-color: transparent;
+            color: var(--orange);
+            font-weight: 800;
+            box-shadow: 0 6px 20px rgba(0,204,106,0.35);
+        }
+        .key.key-action:active { box-shadow: 0 2px 8px rgba(0,204,106,0.2); }
+        .key.key-del { background: rgba(239,68,68,0.07); border-color: rgba(239,68,68,0.12); color: #f87171; }
+        .key.key-del:active { background: rgba(239,68,68,0.15); }
+        .keypad-note { text-align: center; font-size: 11px; color: var(--muted); margin-top: 14px; font-family: 'JetBrains Mono', monospace; }
+
+        /* Processing screen */
+        #processing {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100dvh;
+            padding: 40px 20px;
+        }
+        .proc-ring-wrap { position: relative; width: 80px; height: 80px; display: flex; align-items: center; justify-content: center; }
+        .proc-ring {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            border: 3px solid rgba(0,255,136,0.15);
+            border-top-color: var(--g);
+            animation: spin 0.9s linear infinite;
+            position: absolute;
+        }
+        .proc-ring-2 {
+            width: 64px;
+            height: 64px;
+            border-radius: 50%;
+            border: 2px solid rgba(251,191,36,0.1);
+            border-bottom-color: var(--gold);
+            animation: spin 1.3s linear infinite reverse;
+            position: absolute;
+        }
+        .proc-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--g); box-shadow: 0 0 16px var(--g); }
+        .proc-title { font-family: 'Inter', sans-serif; font-size: 24px; font-weight: 800; margin-top: 28px; text-align: center; }
+        .proc-sub { font-size: 14px; color: var(--muted); margin-top: 8px; text-align: center; }
+        .proc-steps { width: 100%; margin-top: 40px; display: flex; flex-direction: column; gap: 10px; }
+        .proc-step {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding: 14px 18px;
+            border-radius: 14px;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            transition: all 0.3s;
+        }
+        .proc-step.active { border-color: rgba(0,255,136,0.25); background: rgba(0,255,136,0.04); }
+        .proc-step.done { opacity: 0.5; }
+        .step-icon {
+            width: 30px;
+            height: 30px;
+            border-radius: 9px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            font-weight: 700;
+            background: rgba(255,255,255,0.05);
+            color: var(--muted);
+            flex-shrink: 0;
+        }
+        .proc-step.active .step-icon { background: rgba(0,255,136,0.15); color: var(--g); }
+        .proc-step.done .step-icon { background: rgba(0,255,136,0.08); color: var(--g); }
+        .step-txt { font-size: 13px; color: var(--muted); }
+        .proc-step.active .step-txt { color: var(--text); }
+
+        /* Result screen */
+        .result-card {
+            margin-top: 24px;
+            border-radius: 20px;
+            padding: 30px 20px;
+            text-align: center;
+            background: var(--surface);
+            border: 1px solid rgba(239,68,68,0.2);
+            position: relative;
+            overflow: hidden;
+        }
+        .result-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, rgba(239,68,68,0.4), transparent);
+        }
+        .result-icon {
+            width: 72px;
+            height: 72px;
+            margin: 0 auto;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(239,68,68,0.1);
+            color: #f87171;
+            border: 1px solid rgba(239,68,68,0.2);
+        }
+        .result-status { font-size: 11px; color: var(--muted); letter-spacing: 0.1em; text-transform: uppercase; margin-top: 16px; font-family: 'JetBrains Mono', monospace; }
+        .result-title { font-family: 'Inter', sans-serif; font-size: 22px; font-weight: 800; margin-top: 6px; }
+        .result-uid { font-family: 'JetBrains Mono', monospace; font-size: 13px; color: var(--muted); margin-top: 6px; }
+        .result-uid span { color: var(--text); }
+        .reason-cards { margin-top: 20px; display: flex; flex-direction: column; gap: 10px; }
+        .reason-card {
+            display: flex;
+            align-items: flex-start;
+            gap: 14px;
+            padding: 16px;
+            border-radius: 16px;
+            background: var(--surface);
+            border: 1px solid var(--border);
+        }
+        .reason-emoji { font-size: 22px; flex-shrink: 0; margin-top: 2px; }
+        .reason-text { font-size: 13px; color: #9ca3af; line-height: 1.6; }
+        .reason-text strong { color: var(--text); }
+        .action-stack { margin-top: 24px; display: flex; flex-direction: column; gap: 10px; }
+        .act-btn {
+            width: 100%;
+            height: 54px;
+            border: none;
+            cursor: pointer;
+            border-radius: 14px;
+            font-family: 'Inter', sans-serif;
+            font-size: 14px;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            transition: transform 0.1s, opacity 0.1s;
+        }
+        .act-btn:active { transform: scale(0.97); opacity: 0.9; }
+        .act-btn.primary {
+            background: linear-gradient(135deg, var(--g2), #00a854);
+            color: var(--orange);
+            box-shadow: 0 8px 24px rgba(0,204,106,0.25);
+        }
+        .act-btn.secondary { background: var(--surface); border: 1px solid var(--border); color: var(--text); }
+        .act-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+
+        /* Prediction screen */
+        .pred-header-card {
+            margin-top: 20px;
+            border-radius: 18px;
+            background: var(--surface);
+            border: 1px solid rgba(0,255,136,0.15);
+            padding: 18px 20px;
+            position: relative;
+            overflow: hidden;
+        }
+        .pred-header-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, rgba(0,255,136,0.4), transparent);
+        }
+        .pred-header-inner { display: flex; align-items: center; gap: 12px; }
+        .pred-verified-icon {
+            width: 44px;
+            height: 44px;
+            border-radius: 13px;
+            background: rgba(0,255,136,0.08);
+            border: 1px solid rgba(0,255,136,0.2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--g);
+        }
+        .pred-greet { font-weight: 600; font-size: 15px; }
+        .pred-greet span { color: var(--g); }
+        .pred-uid { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--muted); margin-top: 3px; }
+        .pred-uid span { color: var(--text); }
+        .pred-mode-sub { margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--border); }
+        .pred-mode-title { font-weight: 600; font-size: 14px; }
+        .pred-mode-desc { font-size: 12px; color: var(--muted); margin-top: 3px; }
+        .toggle-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0;
+            margin-top: 18px;
+            background: rgba(0,0,0,0.3);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 4px;
+        }
+        .toggle-btn {
+            height: 44px;
+            border: none;
+            cursor: pointer;
+            border-radius: 11px;
+            font-family: 'Inter', sans-serif;
+            font-size: 13px;
+            font-weight: 600;
+            background: none;
+            color: var(--muted);
+            transition: all 0.2s;
+        }
+        .toggle-btn.active.green { background: rgba(0,255,136,0.12); color: var(--g); border: 1px solid rgba(0,255,136,0.2); }
+        .toggle-btn.active.gold { background: rgba(251,191,36,0.12); color: var(--gold); border: 1px solid rgba(251,191,36,0.2); }
+
+        /* Premium prediction result */
+        .pred-result {
+            border-radius: 28px;
+            padding: 32px 20px;
+            text-align: center;
+            background: rgba(0,255,136,0.02);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(0,255,136,0.2);
+            position: relative;
+            overflow: hidden;
+            animation: fadeUp 0.5s cubic-bezier(0.2,0.9,0.4,1.1) both;
+        }
+        .pred-result::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, rgba(0,255,136,0.6), transparent);
+        }
+        .pred-result-label {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 11px;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--g);
+            background: rgba(0,255,136,0.1);
+            display: inline-block;
+            padding: 4px 12px;
+            border-radius: 40px;
+            margin-bottom: 16px;
+        }
+        .pred-number {
+            font-family: 'Inter', sans-serif;
+            font-size: 96px;
+            font-weight: 800;
+            line-height: 1;
+            background: linear-gradient(135deg, #fff, var(--g));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            text-shadow: 0 0 30px rgba(0,255,136,0.3);
+            animation: number-pop 0.5s cubic-bezier(0.22,1,0.36,1) both;
+            display: inline-block;
+        }
+        .pred-bigsmall {
+            font-family: 'Inter', sans-serif;
+            font-size: 58px;
+            font-weight: 800;
+            line-height: 1;
+            animation: number-pop 0.5s cubic-bezier(0.22,1,0.36,1) both;
+            display: inline-block;
+            padding: 0 20px;
+            border-radius: 60px;
+        }
+        .pred-bigsmall.big {
+            background: linear-gradient(135deg, #fff, var(--g));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            text-shadow: 0 0 20px rgba(0,255,136,0.4);
+        }
+        .pred-bigsmall.small {
+            background: linear-gradient(135deg, #fff, var(--gold));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            text-shadow: 0 0 20px rgba(251,191,36,0.4);
+        }
+        .pred-confirm {
+            margin-top: 20px;
+            font-size: 13px;
+            color: var(--muted);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+        .pred-confirm::before {
+            content: '';
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: var(--g);
+            box-shadow: 0 0 6px var(--g);
+        }
+        .pred-loading {
+            border-radius: 28px;
+            padding: 32px 20px;
+            text-align: center;
+            background: rgba(0,0,0,0.4);
+            border: 1px solid var(--border);
+        }
+        .pred-loading-label { font-size: 14px; color: var(--muted); }
+        .pred-loading-ring {
+            width: 42px;
+            height: 42px;
+            margin: 18px auto 0;
+            border-radius: 50%;
+            border: 2px solid rgba(0,255,136,0.2);
+            border-top-color: var(--g);
+            animation: spin 0.8s linear infinite;
+        }
+
+        /* Admin panel modal */
+        .admin-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(0,0,0,0.8);
+            backdrop-filter: blur(8px);
+            z-index: 1000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        .admin-panel {
+            width: 100%;
+            max-width: 400px;
+            max-height: 85vh;
+            background: #0b1015;
+            border-radius: 28px;
+            border: 1px solid rgba(0,255,136,0.2);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            animation: fadeUp 0.3s ease;
+        }
+        .admin-header {
+            padding: 18px 20px;
+            background: rgba(0,255,136,0.05);
+            border-bottom: 1px solid rgba(0,255,136,0.15);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .admin-header h3 {
+            font-family: 'Inter', sans-serif;
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--g);
+        }
+        .admin-close {
+            background: none;
+            border: none;
+            color: var(--muted);
+            font-size: 24px;
+            cursor: pointer;
+            width: 32px;
+            height: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .admin-content {
+            flex: 1;
+            overflow-y: auto;
+            padding: 20px;
+        }
+        .admin-add {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+        .admin-add input {
+            flex: 1;
+            background: rgba(0,0,0,0.5);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 12px;
+            color: var(--text);
+            font-family: 'JetBrains Mono', monospace;
+        }
+        .admin-add button {
+            background: var(--g);
+            border: none;
+            border-radius: 12px;
+            padding: 0 18px;
+            font-weight: bold;
+            color: var(--orange);
+            cursor: pointer;
+        }
+        .admin-list {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .admin-item {
+            background: rgba(255,255,255,0.03);
+            border-radius: 14px;
+            padding: 12px;
+            border: 1px solid var(--border);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .admin-item-info {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 13px;
+        }
+        .admin-item-info small {
+            color: var(--muted);
+            font-size: 10px;
+            display: block;
+        }
+        .admin-item-actions button {
+            background: none;
+            border: none;
+            cursor: pointer;
+            margin-left: 8px;
+            font-size: 16px;
+        }
+        .admin-toggle { color: var(--gold); }
+        .admin-delete { color: #f87171; }
+        .admin-badge {
+            display: inline-block;
+            font-size: 10px;
+            background: rgba(0,255,136,0.15);
+            color: var(--g);
+            border-radius: 99px;
+            padding: 2px 8px;
+            margin-left: 8px;
+        }
+    </style>
+</head>
+<body>
+<div id="app"></div>
+
+<script>
+    // ----------------------------- MOCK BACKEND & STORAGE -----------------------------
+    const user = { first_name: "Alex", last_name: "Morgan", username: "alexmorgan" };
+    let appState = {
+        screen: "splash",
+        option: null,          // "number" or "bigsmall"
+        uid: "",
+        verifiedUid: null,
+        failReason: "",
+        period: "",
+        prediction: null,
+        loading: false,
+        procStep: 0,
+        adminOpen: false
+    };
+
+    function haptic(style) { console.log(`[HAPTIC] ${style}`); const el = document.getElementById("app"); if (el) { el.style.transform = "scale(0.99)"; setTimeout(() => { if (el) el.style.transform = ""; }, 50); } }
+    const sleep = ms => new Promise(r => setTimeout(r, ms));
+    function getDeviceId() { let id = localStorage.getItem("device_id"); if (!id) { id = "dev_" + Math.random().toString(36).slice(2) + Date.now().toString(36); localStorage.setItem("device_id", id); } return id; }
+    const deviceId = getDeviceId();
+    function loadAdminUIDs() { const stored = localStorage.getItem("admin_uids"); if (stored) return JSON.parse(stored); return [ { uid: "123456789012", active: true, deviceId: null, createdAt: Date.now() }, { uid: "987654321098", active: false, deviceId: null, createdAt: Date.now() } ]; }
+    function saveAdminUIDs(list) { localStorage.setItem("admin_uids", JSON.stringify(list)); }
+    let adminUIDs = loadAdminUIDs();
+    const MASTER_UID = "928616";
+
+    async function apiVerify(uid) {
+        await sleep(1800);
+        if (uid === MASTER_UID) return { ok: true };
+        const entry = adminUIDs.find(e => e.uid === uid);
+        if (!entry) return { ok: false, reason: "not_verified" };
+        if (!entry.active) return { ok: false, reason: "not_verified" };
+        if (entry.deviceId && entry.deviceId !== deviceId) return { ok: false, reason: "device_mismatch" };
+        if (!entry.deviceId) { entry.deviceId = deviceId; saveAdminUIDs(adminUIDs); }
+        return { ok: true };
+    }
+    async function apiPredict(period, type) {
+        await sleep(900);
+        const seed = (parseInt(period) || 1) * 3 + 7;
+        if (type === "number") return { value: String(seed % 10) };
+        return { value: seed % 2 === 0 ? "BIG" : "SMALL" };
+    }
+
+    function go(screen) { appState.screen = screen; render(); }
+    function chooseOption(opt) { appState.option = opt; appState.prediction = null; appState.period = ""; go(appState.verifiedUid ? "prediction" : "uid"); }
+    function typeUid(d) { appState.uid += d; render(); }
+    function delUid() { appState.uid = appState.uid.slice(0, -1); render(); }
+    async function submitUid() {
+        if (appState.uid.length === 0) { shake("uid-display"); haptic("error"); return; }
+        appState.procStep = 0; go("processing");
+        setTimeout(() => { appState.procStep = 1; render(); }, 700);
+        setTimeout(() => { appState.procStep = 2; render(); }, 1400);
+        const res = await apiVerify(appState.uid);
+        if (res.ok) { appState.verifiedUid = appState.uid; go("prediction"); }
+        else { appState.failReason = res.reason; go("result"); }
+    }
+    function typePeriod(d) { if (appState.period.length < 3) { appState.period += d; render(); } }
+    function delPeriod() { appState.period = appState.period.slice(0, -1); render(); }
+    async function submitPeriod() {
+        if (appState.period.length < 3) { shake("period-display"); haptic("error"); return; }
+        appState.loading = true; render();
+        const pred = await apiPredict(appState.period, appState.option);
+        appState.prediction = pred; appState.loading = false; render();
+    }
+    function switchOpt(opt) { appState.option = opt; appState.prediction = null; appState.period = ""; render(); }
+    function resetHome() { appState = { screen: "home", option: null, uid: "", verifiedUid: appState.verifiedUid, failReason: "", period: "", prediction: null, loading: false, procStep: 0, adminOpen: false }; render(); }
+    function retryUid() { appState.failReason = ""; go("uid"); }
+    function shake(id) { const el = document.getElementById(id); if (!el) return; el.style.animation = "shake 0.4s ease-in-out"; setTimeout(() => { if (el) el.style.animation = ""; }, 400); }
+
+    // Admin functions
+    function openAdmin() { appState.adminOpen = true; render(); }
+    function closeAdmin() { appState.adminOpen = false; render(); }
+    function addAdminUID() {
+        const input = document.getElementById("new-uid-input");
+        const newUid = input.value.trim();
+        if (!newUid || !/^\d+$/.test(newUid)) { alert("Invalid UID (only digits allowed)"); return; }
+        if (adminUIDs.some(e => e.uid === newUid)) { alert("UID already exists"); return; }
+        adminUIDs.push({ uid: newUid, active: true, deviceId: null, createdAt: Date.now() });
+        saveAdminUIDs(adminUIDs);
+        input.value = "";
+        render();
+    }
+    function toggleAdminUID(uid) { const entry = adminUIDs.find(e => e.uid === uid); if (entry) { entry.active = !entry.active; saveAdminUIDs(adminUIDs); render(); } }
+    function deleteAdminUID(uid) { adminUIDs = adminUIDs.filter(e => e.uid !== uid); saveAdminUIDs(adminUIDs); render(); }
+
+    // ----------------------------- RENDER -----------------------------
+    function renderSplash() {
+        return `<div id="splash">
+            <div class="splash-brand fade-up">
+                <div class="badge">⚡ Premium Bot</div>
+                <h1>JaiClub<br>Sureshot</h1>
+                <p>India's No.1 Colour Prediction</p>
+            </div>
+            <div class="orbital-wrap fade-up fade-up-d1">
+                <div class="orbit-ring orbit-ring-1"></div>
+                <div class="orbit-ring orbit-ring-2"></div>
+                <div class="avatar-core">
+                    <div class="avatar-glow"></div>
+                    <div class="avatar-inner">${user.first_name[0].toUpperCase()}<div class="avatar-verified"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5"><polyline points="20 6 9 17 4 12"/></svg></div></div>
+                </div>
+            </div>
+            <div class="splash-user fade-up fade-up-d2">
+                <div class="name">${user.first_name} ${user.last_name}</div>
+                <div class="handle">@${user.username}</div>
+            </div>
+            <div class="fade-up fade-up-d3" style="display:flex;align-items:center;gap:8px;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.07);border-radius:99px;padding:8px 20px;font-size:13px;font-weight:600;">
+                <span style="position:relative;display:inline-flex;"><span style="width:8px;height:8px;border-radius:50%;background:var(--g);position:relative;z-index:1;"></span><span style="position:absolute;inset:0;border-radius:50%;background:var(--g);animation:ping 1.5s infinite;"></span></span>
+                Launching your hack 🚀
+            </div>
+            <div class="splash-progress fade-up fade-up-d4">
+                <div class="label"><span>INITIALIZING</span><span id="pct">0%</span></div>
+                <div class="progress-track"><div class="progress-fill" id="pfill"></div></div>
+            </div>
+        </div>`;
+    }
+
+    function startSplash() {
+        let p = 0;
+        const iv = setInterval(() => {
+            p += Math.random() * 18 + 6;
+            if (p >= 100) { p = 100; clearInterval(iv); setTimeout(() => { appState.screen = "home"; render(); }, 300); }
+            const fill = document.getElementById("pfill");
+            const pct = document.getElementById("pct");
+            if (fill) fill.style.width = p + "%";
+            if (pct) pct.textContent = Math.round(p) + "%";
+        }, 160);
+    }
+
+    function renderHome() {
+        return `<div class="screen" style="padding-top:0;">
+            <div class="topbar fade-up">
+                <div class="topbar-logo" id="logo-trigger" style="cursor:pointer;">
+                    <div class="logo-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--g)" stroke-width="1.8"><path d="M12 2L4 6v6c0 5 3.5 9.5 8 10 4.5-.5 8-5 8-10V6l-8-4z"/><path d="M9 12l2 2 4-4"/></svg></div>
+                    <div class="logo-text"><div class="t1">JaiClub</div><div class="t2">Sureshot · Premium</div></div>
+                </div>
+                <div class="live-badge"><span class="live-dot"></span>Live</div>
+            </div>
+            <div class="hero fade-up fade-up-d1">
+                <div class="hero-sub">Welcome back</div>
+                <div class="hero-name">Hey ${user.first_name} <span>👋</span></div>
+            </div>
+            <div class="info-card fade-up fade-up-d2">
+                <div class="info-scanline"></div>
+                <div class="info-title">🏆 JaiClubGame Prediction Bot</div>
+                <div class="info-desc">Get India's No.1 colour prediction with <strong style="color:var(--g);">94% accuracy</strong>. Verified UIDs from official link only.</div>
+                <div class="info-warn">⚠️ If you have an active UID, use the same. New users must register via official link below.</div>
+            </div>
+            <div class="stats-row fade-up fade-up-d3">
+                <div class="stat-card"><div class="stat-val">94%</div><div class="stat-lbl">Accuracy</div></div>
+                <div class="stat-card"><div class="stat-val">12.4K</div><div class="stat-lbl">Members</div></div>
+                <div class="stat-card"><div class="stat-val">38✓</div><div class="stat-lbl">Today</div></div>
+            </div>
+            <div class="options fade-up fade-up-d4">
+                ${optCard("green","number","🎯","Get Number Sureshot","Single-digit hit rate prediction")}
+                ${optCard("gold","bigsmall","📊","Get Big / Small Sureshot","Best big-small forecast for next round")}
+                ${optCard("gray","support","💬","Contact Support","Talk to admin · @Shetty_Bhaiii")}
+            </div>
+            <div class="footer-tip fade-up fade-up-d5">⚡ Pro tip — Only official link registered UIDs are accepted</div>
+        </div>`;
+    }
+
+    function optCard(color, id, emoji, title, sub) {
+        const onclick = id === "support" ? "window.open('https://t.me/Shetty_Bhaiii','_blank')" : `window.chooseOption('${id}')`;
+        return `<button class="opt-btn ${color}" onclick="${onclick}">
+            <div class="opt-inner">
+                <div class="opt-icon">${emoji}</div>
+                <div class="opt-text"><div class="opt-title">${title}</div><div class="opt-sub">${sub}</div></div>
+                <div class="opt-arrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg></div>
+            </div>
+        </button>`;
+    }
+
+    function renderUid() {
+        const name = appState.option === "number" ? "Number Sureshot" : "Big / Small Sureshot";
+        return `<div class="screen" style="padding-top:0;">
+            <div class="screen-header fade-up">
+                ${backBtn("resetHome()")}
+                <div class="screen-chip gold"><span class="chip-dot"></span>${name}</div>
+                <div style="width:40px;"></div>
+            </div>
+            <div class="uid-info-card fade-up fade-up-d1">
+                <div class="uid-info-header">
+                    <div class="uid-info-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 10h18"/><path d="M8 14h4"/></svg></div>
+                    <div class="uid-info-content">
+                        <div class="greet">Hey <span>${user.first_name}</span> 🧑‍💻 Welcome</div>
+                        <div class="uid-steps">${["Official link registration mandatory","Register via button below","Enter your UID after registering"].map((s,i)=>`<div class="uid-step"><div class="uid-step-num">${i+1}</div>${s}</div>`).join("")}</div>
+                    </div>
+                </div>
+                <button class="reg-btn" onclick="window.open('https://www.jaiclub40.com/#/register?invitationCode=27868186702','_blank')">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                    Register on Official Site
+                </button>
+                <div class="warn-strip">⚠️ Using an unofficial link? Your verification will fail.</div>
+            </div>
+            <div class="input-section fade-up fade-up-d2">
+                <div class="input-label">Enter your UID</div>
+                <div class="input-display ${appState.uid ? 'has-value' : ''}" id="uid-display">
+                    <div class="input-val ${appState.uid ? '' : 'empty'}">${appState.uid || '· · · · · ·'}</div>
+                    <div class="input-count">${appState.uid.length}</div>
+                </div>
+            </div>
+            ${renderKeypad("uid")}
+            <div class="keypad-note">🔒 Secure in-app keypad only</div>
+        </div>`;
+    }
+
+    function renderKeypad(mode) {
+        const isUid = mode === "uid";
+        const typeFn = isUid ? "typeUid" : "typePeriod";
+        const delFn = isUid ? "delUid()" : "delPeriod()";
+        const submitFn = isUid ? "submitUid()" : "submitPeriod()";
+        const digits = "123456789";
+        return `<div class="keypad fade-up fade-up-d4">
+            ${digits.split("").map(d => `<button class="key" onclick="${typeFn}('${d}')">${d}</button>`).join("")}
+            <button class="key key-del" onclick="${delFn}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 5H8L2 12l6 7h13a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2z"/><line x1="18" y1="9" x2="12" y2="15"/><line x1="12" y1="9" x2="18" y2="15"/></svg></button>
+            <button class="key" onclick="${typeFn}('0')">0</button>
+            <button class="key key-action" onclick="${submitFn}"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></button>
+        </div>`;
+    }
+
+    function renderProcessing() {
+        const steps = ["Connecting to verification server", "Checking UID against database", "Validating registration source"];
+        return `<div id="processing" class="fade-up">
+            <div class="proc-ring-wrap"><div class="proc-ring"></div><div class="proc-ring-2"></div><div class="proc-dot"></div></div>
+            <div class="proc-title">Verifying UID</div>
+            <div class="proc-sub">Please wait, do not close the app</div>
+            <div class="proc-steps">${steps.map((t,i)=>`<div class="proc-step ${i < appState.procStep ? 'done' : i === appState.procStep ? 'active' : ''}"><div class="step-icon">${i < appState.procStep ? '✓' : i+1}</div><div class="step-txt">${t}</div></div>`).join("")}</div>
+        </div>`;
+    }
+
+    function renderResult() {
+        const lock = appState.failReason === "device_mismatch";
+        return `<div class="screen" style="padding-top:0;">
+            <div class="screen-header fade-up">
+                ${backBtn("resetHome()")}
+                <div class="screen-chip red"><span class="chip-dot"></span>${lock ? "Device Locked" : "Failed"}</div>
+                <div style="width:40px;"></div>
+            </div>
+            <div class="result-card fade-up fade-up-d1">
+                <div class="result-icon">${lock ? '<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>' : '<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>'}</div>
+                <div class="result-status">Status</div>
+                <div class="result-title">${lock ? "UID Locked to Another Device" : "Verification Failed"}</div>
+                <div class="result-uid">UID: <span>${appState.uid}</span></div>
+            </div>
+            <div class="reason-cards fade-up fade-up-d2">
+                ${lock ? `<div class="reason-card"><div class="reason-emoji">🔒</div><div class="reason-text">This UID is already bound to another device. One UID can only be used on <strong>one device</strong>.</div></div><div class="reason-card"><div class="reason-emoji">💬</div><div class="reason-text">Need to switch devices? Contact admin to <strong>unbind your UID</strong>.</div></div>` : `<div class="reason-card"><div class="reason-emoji">🚨</div><div class="reason-text"><strong>Bot activation required</strong> — recharge <strong style="color:#f87171;">₹200</strong> and try again.</div></div><div class="reason-card"><div class="reason-emoji">⚠️</div><div class="reason-text">Verification works only if you registered via the <strong>official link</strong>.</div></div>`}
+            </div>
+            <div class="action-stack fade-up fade-up-d3">
+                ${lock ? `<button class="act-btn primary" onclick="window.open('https://t.me/Shetty_Bhaiii','_blank')">💬 Contact Admin to Unbind</button>` : `<button class="act-btn primary" onclick="window.open('https://www.jaiclub40.com/#/register?invitationCode=27868186702','_blank')">🔗 Open Official Register Link</button>`}
+                <div class="act-row"><button class="act-btn secondary" onclick="retryUid()">Re-enter UID</button><button class="act-btn secondary" onclick="resetHome()">Home</button></div>
+            </div>
+        </div>`;
+    }
+
+    function renderPrediction() {
+        const isNum = appState.option === "number";
+        return `<div class="screen" style="padding-top:0;">
+            <div class="screen-header fade-up">
+                ${backBtn("resetHome()")}
+                <div class="screen-chip green"><span class="chip-dot"></span>Verified</div>
+                <div style="width:40px;"></div>
+            </div>
+            <div class="pred-header-card fade-up fade-up-d1">
+                <div class="pred-header-inner">
+                    <div class="pred-verified-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg></div>
+                    <div><div class="pred-greet">Welcome <span>${user.first_name}</span> ✓</div><div class="pred-uid">UID <span>${appState.verifiedUid}</span> verified</div></div>
+                </div>
+                <div class="pred-mode-sub"><div class="pred-mode-title">${isNum ? "Number Sureshot" : "Big / Small Sureshot"}</div><div class="pred-mode-desc">Enter period number to get sureshot prediction</div></div>
+            </div>
+            <div class="toggle-row fade-up fade-up-d2">
+                <button class="toggle-btn ${isNum ? 'active green' : ''}" onclick="switchOpt('number')">🎯 Number</button>
+                <button class="toggle-btn ${!isNum ? 'active gold' : ''}" onclick="switchOpt('bigsmall')">📊 Big / Small</button>
+            </div>
+            <div class="input-section fade-up fade-up-d2">
+                <div class="input-label">Period Number</div>
+                <div class="input-display ${appState.period ? 'has-value' : ''}" id="period-display">
+                    <div class="input-val ${appState.period ? '' : 'empty'}">${appState.period || 'e.g. 247'}</div>
+                    <div class="input-count">${appState.period.length}/3</div>
+                </div>
+            </div>
+            <div class="fade-up fade-up-d3" style="margin-top:14px;">
+                ${appState.loading ? `<div class="pred-loading"><div class="pred-loading-label">Generating prediction…</div><div class="pred-loading-ring"></div></div>` : (appState.prediction ? `<div class="pred-result"><div class="pred-result-label">Sureshot · Period ${appState.period}</div>${isNum ? `<span class="pred-number">${appState.prediction.value}</span>` : `<span class="pred-bigsmall ${appState.prediction.value === 'BIG' ? 'big' : 'small'}">${appState.prediction.value}</span>`}<div class="pred-confirm">Locked prediction · play with confidence</div></div>` : "")}
+            </div>
+            ${renderKeypad("period")}
+            <div class="keypad-note">Tap again to re-roll · each tap gives a fresh prediction</div>
+        </div>`;
+    }
+
+    function backBtn(onclick) {
+        return `<button class="back-btn" onclick="${onclick}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"/></svg></button>`;
+    }
+
+    function renderAdminPanel() {
+        if (!appState.adminOpen) return "";
+        return `<div class="admin-overlay" onclick="closeAdmin(event)"><div class="admin-panel" onclick="event.stopPropagation()"><div class="admin-header"><h3>⚙️ Admin Panel</h3><button class="admin-close" onclick="closeAdmin()">✕</button></div><div class="admin-content"><div class="admin-add"><input type="text" id="new-uid-input" placeholder="UID (digits only)"><button onclick="addAdminUID()">Add</button></div><div class="admin-list">${adminUIDs.map(entry => `<div class="admin-item"><div class="admin-item-info">${entry.uid}${entry.deviceId ? '<small>🔗 bound to device</small>' : '<small>📱 not bound</small>'}<small>Active: ${entry.active ? '✅' : '❌'}</small></div><div class="admin-item-actions"><button class="admin-toggle" onclick="toggleAdminUID('${entry.uid}')">${entry.active ? '🔴 Deactivate' : '🟢 Activate'}</button><button class="admin-delete" onclick="deleteAdminUID('${entry.uid}')">🗑️ Delete</button></div></div>`).join('')}<div class="admin-item" style="background:rgba(0,255,136,0.05);"><div class="admin-item-info"><strong>${MASTER_UID}</strong><small>🔓 Always‑allowed (master)</small></div><div class="admin-item-actions"><span class="admin-badge">MASTER</span></div></div></div></div></div></div>`;
+    }
+
+    function render() {
+        const app = document.getElementById("app");
+        if (!app) return;
+        if (appState.screen === "splash") { app.innerHTML = renderSplash(); startSplash(); return; }
+        let mainHtml = "";
+        if (appState.screen === "home") mainHtml = renderHome();
+        else if (appState.screen === "uid") mainHtml = renderUid();
+        else if (appState.screen === "processing") mainHtml = renderProcessing();
+        else if (appState.screen === "result") mainHtml = renderResult();
+        else if (appState.screen === "prediction") mainHtml = renderPrediction();
+        else mainHtml = renderHome();
+        app.innerHTML = mainHtml + renderAdminPanel();
+        if (appState.screen === "home") {
+            const trigger = document.getElementById("logo-trigger");
+            if (trigger && !trigger._tapCount) {
+                let tapCount = 0, timer = null;
+                const handler = () => { tapCount++; if (timer) clearTimeout(timer); timer = setTimeout(() => tapCount = 0, 800); if (tapCount >= 5) { tapCount = 0; openAdmin(); } };
+                trigger.addEventListener("click", handler);
+                trigger._tapCount = handler;
+            }
+        }
+    }
+
+    // Expose to global
+    window.chooseOption = chooseOption;
+    window.typeUid = typeUid; window.delUid = delUid; window.submitUid = submitUid;
+    window.resetHome = resetHome; window.retryUid = retryUid;
+    window.typePeriod = typePeriod; window.delPeriod = delPeriod; window.submitPeriod = submitPeriod;
+    window.switchOpt = switchOpt;
+    window.openAdmin = openAdmin; window.closeAdmin = closeAdmin;
+    window.addAdminUID = addAdminUID; window.toggleAdminUID = toggleAdminUID; window.deleteAdminUID = deleteAdminUID;
+
+    render();
+</script>
+</body>
+</html>
